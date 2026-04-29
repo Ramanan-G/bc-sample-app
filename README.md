@@ -25,7 +25,7 @@ Leveraging **Arrow-kt**, the repository layer returns `Either<Throwable, T>` typ
 ---
 
 ## 🛠 Tech Stack
-- **UI**: Jetpack Compose (Material 3.
+- **UI**: Jetpack Compose (Material 3).
 - **Architecture**: MVVM/MVI with Clean Architecture.
 - **Dependency Injection**: Hilt.
 - **Networking**: Retrofit + Kotlinx Serialization.
